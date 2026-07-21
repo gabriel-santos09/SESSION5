@@ -1,0 +1,15 @@
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\bin\Debug\WFA_SessionCinco.exe.config
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\bin\Debug\WFA_SessionCinco.exe
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\bin\Debug\WFA_SessionCinco.pdb
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\bin\Debug\Newtonsoft.Json.dll
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\bin\Debug\Newtonsoft.Json.xml
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\obj\Debug\WFA_SessionCinco.csproj.AssemblyReference.cache
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\obj\Debug\WFA_SessionCinco.Form1.resources
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\obj\Debug\WFA_SessionCinco.Form2.resources
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\obj\Debug\WFA_SessionCinco.Form3.resources
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\obj\Debug\WFA_SessionCinco.Properties.Resources.resources
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\obj\Debug\WFA_SessionCinco.csproj.GenerateResource.cache
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\obj\Debug\WFA_SessionCinco.csproj.CoreCompileInputs.cache
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\obj\Debug\WFA_Sess.627FBB1C.Up2Date
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\obj\Debug\WFA_SessionCinco.exe
+C:\Users\46123515845\Dev\WINFORMS\WFA_SessionCinco\WFA_SessionCinco\obj\Debug\WFA_SessionCinco.pdb

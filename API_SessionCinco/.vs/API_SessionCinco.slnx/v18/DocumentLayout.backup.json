@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\46123515845\\Dev\\API\\API_SessionCinco\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1E686DED-C75B-45AD-B711-C8CD7610736E}|API_SessionCinco\\API_SessionCinco.csproj|c:\\users\\46123515845\\dev\\api\\api_sessioncinco\\api_sessioncinco\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E686DED-C75B-45AD-B711-C8CD7610736E}|API_SessionCinco\\API_SessionCinco.csproj|solutionrelative:api_sessioncinco\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E686DED-C75B-45AD-B711-C8CD7610736E}|API_SessionCinco\\API_SessionCinco.csproj|c:\\users\\46123515845\\dev\\api\\api_sessioncinco\\api_sessioncinco\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E686DED-C75B-45AD-B711-C8CD7610736E}|API_SessionCinco\\API_SessionCinco.csproj|solutionrelative:api_sessioncinco\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E686DED-C75B-45AD-B711-C8CD7610736E}|API_SessionCinco\\API_SessionCinco.csproj|c:\\users\\46123515845\\dev\\api\\api_sessioncinco\\api_sessioncinco\\dtos\\orderadvancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E686DED-C75B-45AD-B711-C8CD7610736E}|API_SessionCinco\\API_SessionCinco.csproj|solutionrelative:api_sessioncinco\\dtos\\orderadvancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderAdvancedto.cs",
+              "DocumentMoniker": "C:\\Users\\46123515845\\Dev\\API\\API_SessionCinco\\API_SessionCinco\\DTOs\\OrderAdvancedto.cs",
+              "RelativeDocumentMoniker": "API_SessionCinco\\DTOs\\OrderAdvancedto.cs",
+              "ToolTip": "C:\\Users\\46123515845\\Dev\\API\\API_SessionCinco\\API_SessionCinco\\DTOs\\OrderAdvancedto.cs",
+              "RelativeToolTip": "API_SessionCinco\\DTOs\\OrderAdvancedto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T18:05:15.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Orderdto.cs",
+              "DocumentMoniker": "C:\\Users\\46123515845\\Dev\\API\\API_SessionCinco\\API_SessionCinco\\DTOs\\Orderdto.cs",
+              "RelativeDocumentMoniker": "API_SessionCinco\\DTOs\\Orderdto.cs",
+              "ToolTip": "C:\\Users\\46123515845\\Dev\\API\\API_SessionCinco\\API_SessionCinco\\DTOs\\Orderdto.cs",
+              "RelativeToolTip": "API_SessionCinco\\DTOs\\Orderdto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T17:57:18.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\46123515845\\Dev\\API\\API_SessionCinco\\API_SessionCinco\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "API_SessionCinco\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\46123515845\\Dev\\API\\API_SessionCinco\\API_SessionCinco\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "API_SessionCinco\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAcwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T17:50:04.091Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

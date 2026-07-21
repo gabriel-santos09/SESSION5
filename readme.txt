@@ -1,0 +1,1 @@
+Adicionei uma nova rota /api/order/{id}/list para retornar a lista de logs de um order conforme seu id

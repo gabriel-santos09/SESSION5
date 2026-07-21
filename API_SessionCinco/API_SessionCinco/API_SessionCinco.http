@@ -1,0 +1,6 @@
+@API_SessionCinco_HostAddress = http://localhost:5006
+
+GET {{API_SessionCinco_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
